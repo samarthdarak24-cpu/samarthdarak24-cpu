@@ -1,89 +1,71 @@
-<div align="center">
+[![MasterHead](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)](https://github.com/samarthdarak24-cpu)
 
-# Hi, I'm Samarth Darak 👋
+<h1 align="center">Hi 👋, I'm Samarth Darak!</h1>
+<h3 align="center">🚀 Computer Engineering student at VIT Pune | Building intelligent applications and scalable software solutions!</h3>
 
-**Software Engineer · Backend Developer · Full-Stack Developer · Applied AI Enthusiast**
+<img align="right" alt="Coding" width="450" src="https://i.pinimg.com/originals/68/f3/ff/68f3ff8ddc1699f6234abee4e1d58dd9.gif">
 
-B.Tech Computer Engineering @ VIT Pune · CGPA 8.8/10 · Pune, Maharashtra, India
-
-🚀 Open to internship & full-time opportunities
-
-[![GitHub](https://img.shields.io/badge/GitHub-samarthdarak24--cpu-181717?style=for-the-badge&logo=github)](https://github.com/samarthdarak24-cpu)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-samarth--darak-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/samarth-darak)
-[![Email](https://img.shields.io/badge/Email-daraksamarth00@gmail.com-ea4335?style=for-the-badge&logo=gmail)](mailto:daraksamarth00@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Website-2ea44f?style=for-the-badge&logo=globe)](https://samarthdarak24-cpu.github.io)
-
-</div>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=samarthdarak24-cpu&label=Profile%20views&color=0e75b6&style=flat" alt="samarthdarak24-cpu" /> </p>
 
 ---
 
-## 📊 GitHub Stats
-
-<table>
-  <tr>
-    <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=samarthdarak24-cpu&show_icons=true&theme=radical&hide_border=true&title_color=5b8cff&icon_color=5b8cff&text_color=c9d1e9" alt="GitHub Stats" />
-    </td>
-    <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarthdarak24-cpu&layout=compact&theme=radical&hide_border=true&title_color=5b8cff&text_color=c9d1e9" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
+## 👀 Interests:
+- **Backend Engineering** & **Full Stack Development**
+- **Applied AI** & **Computer Vision**
+- Systems optimization in **DSA**, **Operating Systems**, and **Databases**
 
 ---
 
-## 🛠️ Tech Stack
-
-| Category | Technologies |
-| --- | --- |
-| **Languages** | Java, C++, Python, JavaScript, TypeScript, SQL |
-| **Backend** | Spring Boot, Spring MVC, Spring Security, Express.js, FastAPI, REST APIs |
-| **Frontend** | React.js, Next.js, HTML5, CSS3, Bootstrap, Tailwind CSS |
-| **Databases** | MySQL, PostgreSQL, MongoDB, SQLite, Redis |
-| **AI / ML / CV** | MediaPipe, Three.js, OpenCV, TensorFlow, LLM APIs, Embeddings, pgvector, LangChain |
-| **Tools** | Git, GitHub, Docker |
+## 🌱 Currently Learning:
+- Advanced **Java Spring Boot** concepts
+- Real-world **embeddings**, **RAG** and **LLM** pipelines
+- Building real-time projects in **Python** and **TypeScript**
 
 ---
 
-## 📂 Selected Projects
-
-| Project | Description | Tech |
-| --- | --- | --- |
-| **[JewelFit 3D](https://github.com/samarthdarak24-cpu/virtuall-jwellery-)** | AI-powered virtual jewelry try-on with facial landmarks & 3D rendering | React, MediaPipe, Three.js |
-| **[TrustDrive](https://github.com/samarthdarak24-cpu/we-duo)** | Vehicle history passport with OCR, fraud signals & 3D inspection | Next.js, FastAPI, R3F |
-| **[Farmlink](https://github.com/samarthdarak24-cpu/Farmlink)** | Farmer-to-buyer digital marketplace (hackathon winner) | React, Node.js, MongoDB |
-| **[DocuTrace](https://github.com/samarthdarak24-cpu/document-verification)** | Deterministic document verification & similarity system | Python, FastAPI, React |
-| **[Razorpay Commerce](https://github.com/samarthdarak24-cpu/Razorpay)** | Full-stack e-commerce platform with secure checkout | Java, Spring Boot, React, MySQL |
-| **[GridHeal](https://github.com/samarthdarak24-cpu/energy-simulation)** | Self-healing renewable energy grid simulation | Python, FastAPI, React |
-| **[Precedent](https://github.com/samarthdarak24-cpu/codex48)** | AI brand governance & content approval platform | React, FastAPI, SQLAlchemy |
-| **[SnackShield](https://github.com/samarthdarak24-cpu/snackshield)** | AI anti-counterfeit platform with blockchain verification | MERN, Blockchain, AI |
-| **[Collab Editor](https://github.com/samarthdarak24-cpu/Google-collab-editor-)** | Real-time collaborative document editor | React, Socket.IO, MongoDB |
-| **[Signalpost](https://github.com/samarthdarak24-cpu/Signalpost-Build-An-Agent-That-Finds-Company-Information)** | Evidence-backed company intelligence engine | Python, LLM, Retrieval |
-| **[LostLink AI](https://github.com/samarthdarak24-cpu/1stsolo-hackathon)** | Lost & found platform with ownership verification | Node.js, React, MongoDB |
-| **[BidShield](https://github.com/samarthdarak24-cpu/sihhack-pb)** | Government tender intelligence platform | Next.js 16, TypeScript |
-| **[Thermal Shelter](https://github.com/samarthdarak24-cpu/3rd-sih-pb)** | SIH PS51 parametric shelter design tool | Python, FastAPI, React |
-| **[SentinelGuard](https://github.com/samarthdarak24-cpu/millitry)** | IoT soldier safety system with AI vision | Node.js, YOLOv8, Sensors |
-| **[Heirloom](https://github.com/samarthdarak24-cpu/heirlooms)** | Trust-minimised digital succession protocol | TypeScript, Docker |
-| **[ODOP](https://github.com/samarthdarak24-cpu/ODOP)** | One District One Product artisan marketplace | Next.js, Tailwind CSS |
-
-> View all 19 projects with cover images on my [portfolio](https://samarthdarak24-cpu.github.io).
+## 💞️ Open to Collaborate on:
+- **Open-source projects**
+- **Web Development** & **Backend systems**
+- **AI & ML-based Solutions**
 
 ---
 
-## 🏆 Achievements
-
-- 🏆 **Winner — ISIH 2026**, VIT Pune
-- 🏆 **Winner — MVPM Heera Hackathon & Innovation Challenge** (for Farmlink)
-- 🥇 **Best Paper Presentation Award** — Real-Time AR Jewelry Try-On System
-- 📄 **Research Publication Recognition** — Dept. of Computer Engineering, VIT Pune
+## 📫 Reach Out:
+<p align="left">
+  <a href="https://www.linkedin.com/in/samarth-darak/" target="blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
+  </a>
+  <a href="https://github.com/samarthdarak24-cpu" target="blank">
+    <img align="center" src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" height="30" width="40" />
+  </a>
+  <a href="mailto:daraksamarth00@gmail.com">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="Email" height="30" width="40" />
+  </a>
+  <a href="https://samarthdarak24-cpu.github.io" target="blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Web/globe.svg" alt="Portfolio" height="30" width="40" />
+  </a>
+</p>
 
 ---
 
-## 📫 Let's Connect
+## 🛠️ Languages & Tools:
+<p align="left">
+  <a href="https://www.java.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/></a>
+  <a href="https://www.python.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
+  <a href="https://isocpp.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a>
+  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/></a>
+  <a href="https://spring.io/projects/spring-boot" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring" width="40" height="40"/></a>
+  <a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40"/></a>
+  <a href="https://nodejs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/></a>
+  <a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/></a>
+  <a href="https://www.mysql.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/mysql/mysql-ar21.svg" alt="MySQL" width="40" height="40"/></a>
+  <a href="https://www.postgresql.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/></a>
+  <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/></a>
+  <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/></a>
+</p>
 
-- **Email:** daraksamarth00@gmail.com
-- **LinkedIn:** [linkedin.com/in/samarth-darak](https://linkedin.com/in/samarth-darak)
-- **Portfolio:** [samarthdarak24-cpu.github.io](https://samarthdarak24-cpu.github.io)
-- **Location:** Pune, Maharashtra, India
+---
 
-⭐️ Feel free to explore my repositories and star the ones you like!
+| <a href="https://github.com/samarthdarak24-cpu"><img align="center" src="https://github-readme-stats.vercel.app/api?username=samarthdarak24-cpu&show_icons=true&theme=tokyonight&hide_border=true" alt="Samarth's GitHub stats" /></a> | <a href="https://github.com/samarthdarak24-cpu"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samarthdarak24-cpu&layout=compact&theme=tokyonight&hide_border=true" /></a> |
+| ------------- | ------------- |
