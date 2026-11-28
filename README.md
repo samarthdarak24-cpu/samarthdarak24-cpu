@@ -55,8 +55,18 @@ B.Tech Computer Engineering @ VIT Pune · CGPA 8.8/10 · Pune, Maharashtra, Indi
 | **[DocuTrace](https://github.com/samarthdarak24-cpu/document-verification)** | Deterministic document verification & similarity system | Python, FastAPI, React |
 | **[Razorpay Commerce](https://github.com/samarthdarak24-cpu/Razorpay)** | Full-stack e-commerce platform with secure checkout | Java, Spring Boot, React, MySQL |
 | **[GridHeal](https://github.com/samarthdarak24-cpu/energy-simulation)** | Self-healing renewable energy grid simulation | Python, FastAPI, React |
+| **[Precedent](https://github.com/samarthdarak24-cpu/codex48)** | AI brand governance & content approval platform | React, FastAPI, SQLAlchemy |
+| **[SnackShield](https://github.com/samarthdarak24-cpu/snackshield)** | AI anti-counterfeit platform with blockchain verification | MERN, Blockchain, AI |
+| **[Collab Editor](https://github.com/samarthdarak24-cpu/Google-collab-editor-)** | Real-time collaborative document editor | React, Socket.IO, MongoDB |
+| **[Signalpost](https://github.com/samarthdarak24-cpu/Signalpost-Build-An-Agent-That-Finds-Company-Information)** | Evidence-backed company intelligence engine | Python, LLM, Retrieval |
+| **[LostLink AI](https://github.com/samarthdarak24-cpu/1stsolo-hackathon)** | Lost & found platform with ownership verification | Node.js, React, MongoDB |
+| **[BidShield](https://github.com/samarthdarak24-cpu/sihhack-pb)** | Government tender intelligence platform | Next.js 16, TypeScript |
+| **[Thermal Shelter](https://github.com/samarthdarak24-cpu/3rd-sih-pb)** | SIH PS51 parametric shelter design tool | Python, FastAPI, React |
+| **[SentinelGuard](https://github.com/samarthdarak24-cpu/millitry)** | IoT soldier safety system with AI vision | Node.js, YOLOv8, Sensors |
+| **[Heirloom](https://github.com/samarthdarak24-cpu/heirlooms)** | Trust-minimised digital succession protocol | TypeScript, Docker |
+| **[ODOP](https://github.com/samarthdarak24-cpu/ODOP)** | One District One Product artisan marketplace | Next.js, Tailwind CSS |
 
-> View all projects on my [portfolio](https://samarthdarak24-cpu.github.io).
+> View all 19 projects with cover images on my [portfolio](https://samarthdarak24-cpu.github.io).
 
 ---
 
